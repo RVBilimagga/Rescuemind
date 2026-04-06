@@ -1,0 +1,55 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ========================
+# Virtual Environments
+# ========================
+venv/
+env/
+.env
+.venv/
+
+# ========================
+# Dataset (too large for GitHub)
+# See README for download link
+# ========================
+data/dataset/
+data/matrix/
+
+
+# ========================
+# Intermediate / generated files
+# ========================
+blurred_matrix.csv
+
+# ========================
+# OS & Editor
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ========================
+# Logs & temp
+# ========================
+*.log
+*.tmp
+*.cache
