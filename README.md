@@ -129,7 +129,7 @@ This populates the `data/matrix/` folders with 30×30 composite grids.
 Open `final.ipynb`, load a grid image, and run all cells to produce the prediction heatmap.
 
 ## Dataset
-Download from Kaggle: https://kaggle.com/datasets/buisnesrv/rescuemind-dataset
+Download from Kaggle: [https://kaggle.com/datasets/buisnesrv/rescuemind-dataset](https://www.kaggle.com/datasets/buisnesrv/rescue-mind)
 Place it at: Rescuemind/
 
 ---
